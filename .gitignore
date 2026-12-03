@@ -1,10 +1,3 @@
-# Test & preview screenshots (generated locally, not part of source)
-test_*.png
-temp_*.html
-
-# Legacy backup file
-index_website.html
-
 # OS & Editor files
 .DS_Store
 Thumbs.db
@@ -13,5 +6,5 @@ desktop.ini
 *.swo
 *~
 
-# Node (if ever used)
+# Node / Build
 node_modules/
